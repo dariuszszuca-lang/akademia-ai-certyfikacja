@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Palety kolorów — NSL × KW × Akademia AI</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;background:#f5f3f0;color:#1a1612;padding:40px 24px}
+h1{font-size:28px;text-align:center;margin-bottom:8px}
+.sub{text-align:center;color:#888;font-size:14px;margin-bottom:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(480px,1fr));gap:32px;max-width:1200px;margin:0 auto}
+.palette{background:#fff;border-radius:20px;padding:28px;box-shadow:0 2px 16px rgba(0,0,0,0.06);position:relative}
+.palette-num{position:absolute;top:16px;right:20px;font-size:13px;font-weight:700;color:#bbb;letter-spacing:1px}
+.palette-name{font-size:18px;font-weight:700;margin-bottom:4px}
+.palette-vibe{font-size:13px;color:#888;margin-bottom:16px}
+.colors{display:flex;gap:0;border-radius:14px;overflow:hidden;height:80px;margin-bottom:16px}
+.color{flex:1;position:relative;cursor:pointer;transition:flex .2s}
+.color:hover{flex:1.5}
+.color-label{position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:10px;font-weight:600;color:rgba(255,255,255,0.9);text-shadow:0 1px 3px rgba(0,0,0,0.4);opacity:0;transition:opacity .2s}
+.color:hover .color-label{opacity:1}
+.preview{border-radius:14px;overflow:hidden;border:1px solid #eee}
+.preview-nav{height:48px;display:flex;align-items:center;padding:0 20px;gap:12px}
+.preview-nav .dot{width:10px;height:10px;border-radius:50%}
+.preview-nav .logo{font-size:12px;font-weight:700;letter-spacing:1px}
+.preview-body{padding:32px 24px;text-align:center}
+.preview-body h2{font-size:22px;font-weight:700;margin-bottom:8px}
+.preview-body p{font-size:13px;margin-bottom:16px;line-height:1.6}
+.preview-btn{display:inline-block;padding:10px 28px;border-radius:10px;font-size:13px;font-weight:700;border:none;cursor:pointer}
+.preview-cards{display:flex;gap:8px;justify-content:center;margin-top:16px}
+.preview-card{width:100px;height:56px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px}
+</style>
+</head>
+<body>
+
+<h1>Palety kolorów — Platforma NSL</h1>
+<p class="sub">10 wariantów do wyboru. Kliknij kolor żeby zobaczyć hex.</p>
+
+<div class="grid" id="palettes"></div>
+
+<script>
+const palettes = [
+  {
+    num: 1, name: "Złoty Agent", vibe: "Luksus, prestiż, premium",
+    colors: ["#1a1a2e","#16213e","#D4AF37","#F5E6A3","#f8f6f0"],
+    nav: "#1a1a2e", navText: "#D4AF37", body: "#f8f6f0", bodyText: "#1a1a2e",
+    accent: "#D4AF37", btn: "#D4AF37", btnText: "#1a1a2e", card: "#16213e", cardText: "#D4AF37"
+  },
+  {
+    num: 2, name: "Ocean Sopot", vibe: "Spokój, zaufanie, profesjonalizm",
+    colors: ["#0c4a6e","#0e7490","#22d3ee","#e0f7fa","#fafafa"],
+    nav: "#0c4a6e", navText: "#22d3ee", body: "#fafafa", bodyText: "#0c4a6e",
+    accent: "#0e7490", btn: "#0e7490", btnText: "#fff", card: "#e0f7fa", cardText: "#0c4a6e"
+  },
+  {
+    num: 3, name: "Ciepły Piasek", vibe: "Przystępny, ciepły, nieruchomości",
+    colors: ["#78350f","#c0652a","#f59e0b","#fef3c7","#fffbeb"],
+    nav: "#78350f", navText: "#f59e0b", body: "#fffbeb", bodyText: "#78350f",
+    accent: "#c0652a", btn: "#c0652a", btnText: "#fff", card: "#fef3c7", cardText: "#78350f"
+  },
+  {
+    num: 4, name: "Nowoczesna Zieleń", vibe: "Świeżość, wzrost, energia",
+    colors: ["#064e3b","#059669","#34d399","#d1fae5","#f0fdf4"],
+    nav: "#064e3b", navText: "#34d399", body: "#f0fdf4", bodyText: "#064e3b",
+    accent: "#059669", btn: "#059669", btnText: "#fff", card: "#d1fae5", cardText: "#064e3b"
+  },
+  {
+    num: 5, name: "Elegancki Grafit", vibe: "Minimalizm, tech, nowoczesność",
+    colors: ["#111111","#333333","#666666","#e5e5e5","#fafafa"],
+    nav: "#111111", navText: "#e5e5e5", body: "#fafafa", bodyText: "#111111",
+    accent: "#333333", btn: "#111111", btnText: "#fff", card: "#e5e5e5", cardText: "#111111"
+  },
+  {
+    num: 6, name: "Fioletowa Moc", vibe: "AI, innowacja, przyszłość",
+    colors: ["#1e1040","#5b21b6","#8b5cf6","#ede9fe","#faf5ff"],
+    nav: "#1e1040", navText: "#8b5cf6", body: "#faf5ff", bodyText: "#1e1040",
+    accent: "#5b21b6", btn: "#5b21b6", btnText: "#fff", card: "#ede9fe", cardText: "#1e1040"
+  },
+  {
+    num: 7, name: "Burgund Klasyczny", vibe: "Tradycja, solidność, elegancja",
+    colors: ["#450a0a","#991b1b","#dc2626","#fee2e2","#fef2f2"],
+    nav: "#450a0a", navText: "#fee2e2", body: "#fef2f2", bodyText: "#450a0a",
+    accent: "#991b1b", btn: "#991b1b", btnText: "#fff", card: "#fee2e2", cardText: "#450a0a"
+  },
+  {
+    num: 8, name: "Morski Kontrast", vibe: "Odważny, energiczny, wyróżniający",
+    colors: ["#0f172a","#1e40af","#3b82f6","#dbeafe","#f8fafc"],
+    nav: "#0f172a", navText: "#3b82f6", body: "#f8fafc", bodyText: "#0f172a",
+    accent: "#1e40af", btn: "#1e40af", btnText: "#fff", card: "#dbeafe", cardText: "#0f172a"
+  },
+  {
+    num: 9, name: "Kremowy Loft", vibe: "Ciepły, naturalny, nieruchomości premium",
+    colors: ["#292524","#78716c","#a8a29e","#e7e5e4","#faf8f5"],
+    nav: "#292524", navText: "#a8a29e", body: "#faf8f5", bodyText: "#292524",
+    accent: "#78716c", btn: "#292524", btnText: "#faf8f5", card: "#e7e5e4", cardText: "#292524"
+  },
+  {
+    num: 10, name: "Neon Dark", vibe: "Tech, nocny tryb, futurystyczny",
+    colors: ["#0a0a0f","#1a1a2e","#22d3ee","#f97316","#ffffff"],
+    nav: "#0a0a0f", navText: "#22d3ee", body: "#0a0a0f", bodyText: "#ffffff",
+    accent: "#22d3ee", btn: "#f97316", btnText: "#fff", card: "#1a1a2e", cardText: "#22d3ee"
+  },
+  {
+    num: 11, name: "Oliwkowy Dom", vibe: "Naturalny, ekologiczny, spokojny",
+    colors: ["#1a2e1a","#3d5a3d","#6b8f6b","#d4e6d4","#f2f7f2"],
+    nav: "#1a2e1a", navText: "#6b8f6b", body: "#f2f7f2", bodyText: "#1a2e1a",
+    accent: "#3d5a3d", btn: "#3d5a3d", btnText: "#fff", card: "#d4e6d4", cardText: "#1a2e1a"
+  },
+  {
+    num: 12, name: "Miedziany Sunset", vibe: "Ciepły, wyrazisty, zachód słońca",
+    colors: ["#2d1810","#8b4513","#cd7f32","#f4d9b0","#fdf6ed"],
+    nav: "#2d1810", navText: "#cd7f32", body: "#fdf6ed", bodyText: "#2d1810",
+    accent: "#8b4513", btn: "#cd7f32", btnText: "#2d1810", card: "#f4d9b0", cardText: "#2d1810"
+  },
+  {
+    num: 13, name: "Lazurowy Błękit", vibe: "Morze, zaufanie, klarowność",
+    colors: ["#0a3d62","#1289A7","#38ada9","#c8f0ef","#f0fffe"],
+    nav: "#0a3d62", navText: "#38ada9", body: "#f0fffe", bodyText: "#0a3d62",
+    accent: "#1289A7", btn: "#1289A7", btnText: "#fff", card: "#c8f0ef", cardText: "#0a3d62"
+  },
+  {
+    num: 14, name: "Róż & Granat", vibe: "Nowoczesny kontrast, kobiecy akcent",
+    colors: ["#1e1b4b","#312e81","#e879a8","#fce7f3","#fdf2f8"],
+    nav: "#1e1b4b", navText: "#e879a8", body: "#fdf2f8", bodyText: "#1e1b4b",
+    accent: "#e879a8", btn: "#312e81", btnText: "#fff", card: "#fce7f3", cardText: "#1e1b4b"
+  },
+  {
+    num: 15, name: "Beton & Neon", vibe: "Industrialny, miejski, loft",
+    colors: ["#1c1c1c","#2c2c2c","#00e676","#b9f6ca","#f5f5f5"],
+    nav: "#1c1c1c", navText: "#00e676", body: "#f5f5f5", bodyText: "#1c1c1c",
+    accent: "#00e676", btn: "#1c1c1c", btnText: "#00e676", card: "#b9f6ca", cardText: "#1c1c1c"
+  },
+];
+
+const container = document.getElementById('palettes');
+palettes.forEach(p => {
+  const div = document.createElement('div');
+  div.className = 'palette';
+  div.innerHTML = `
+    <div class="palette-num">#${p.num}</div>
+    <div class="palette-name">${p.name}</div>
+    <div class="palette-vibe">${p.vibe}</div>
+    <div class="colors">
+      ${p.colors.map(c => `<div class="color" style="background:${c}" onclick="navigator.clipboard.writeText('${c}')"><div class="color-label">${c}</div></div>`).join('')}
+    </div>
+    <div class="preview" style="border-color:${p.colors[2]}20">
+      <div class="preview-nav" style="background:${p.nav}">
+        <div class="dot" style="background:${p.navText}"></div>
+        <div class="logo" style="color:${p.navText}">NSL × AKADEMIA AI</div>
+      </div>
+      <div class="preview-body" style="background:${p.body}">
+        <h2 style="color:${p.bodyText}">AI które łączy agentów <span style="color:${p.accent}">w deale</span></h2>
+        <p style="color:${p.bodyText}80">Rano dostajesz gotowe matche. Jedno kliknięcie — intro gotowe.</p>
+        <button class="preview-btn" style="background:${p.btn};color:${p.btnText}">Dołącz do sieci</button>
+        <div class="preview-cards">
+          <div class="preview-card" style="background:${p.card};color:${p.cardText}">☀️</div>
+          <div class="preview-card" style="background:${p.card};color:${p.cardText}">🔗</div>
+          <div class="preview-card" style="background:${p.card};color:${p.cardText}">📊</div>
+        </div>
+      </div>
+    </div>
+  `;
+  container.appendChild(div);
+});
+</script>
+</body>
+</html>
