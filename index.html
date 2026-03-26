@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certyfikacja KW-NSL-AI — Akademia AI w Nieruchomościach</title>
+    <meta name="description" content="Program certyfikacji AI w Nieruchomościach. Keller Williams × Nieruchomości Spod Lady × Akademia AI.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: { 900: '#060e1a', 800: '#0b1a30', 700: '#0f2240', 600: '#142d52' },
+                        gold: { 50: '#fdf8e8', 100: '#f9ecbe', 200: '#f5e08e', 300: '#d4af37', 400: '#c9a020', 500: '#b8900a' },
+                    },
+                    fontFamily: {
+                        display: ['Playfair Display', 'serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gold-text { background: linear-gradient(135deg, #d4af37, #f5e08e, #d4af37); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .gold-border { border-color: rgba(212, 175, 55, 0.3); }
+        .glass { background: rgba(11, 26, 48, 0.6); backdrop-filter: blur(20px); border: 1px solid rgba(212, 175, 55, 0.1); }
+        .glass-hover:hover { border-color: rgba(212, 175, 55, 0.3); transform: translateY(-2px); }
+        .glow { box-shadow: 0 0 60px rgba(212, 175, 55, 0.08); }
+    </style>
+</head>
+<body class="bg-navy-900 text-white antialiased">
+
+    <!-- NAV -->
+    <nav class="fixed top-0 w-full z-50 glass">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full border border-gold-300/40 flex items-center justify-center">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(212,175,55,0.8)" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="3"/><circle cx="12" cy="4" r="1.5"/><circle cx="12" cy="20" r="1.5"/>
+                        <circle cx="4" cy="8" r="1.5"/><circle cx="20" cy="8" r="1.5"/><circle cx="4" cy="16" r="1.5"/><circle cx="20" cy="16" r="1.5"/>
+                        <line x1="12" y1="9" x2="12" y2="5.5"/><line x1="12" y1="15" x2="12" y2="18.5"/>
+                        <line x1="9.5" y1="10.5" x2="5.5" y2="8.5"/><line x1="14.5" y1="10.5" x2="18.5" y2="8.5"/>
+                        <line x1="9.5" y1="13.5" x2="5.5" y2="15.5"/><line x1="14.5" y1="13.5" x2="18.5" y2="15.5"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-sm font-bold tracking-wider text-gold-300">KW-NSL-AI</span>
+                    <span class="text-[10px] block text-white/40 tracking-widest uppercase">Certyfikacja</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm text-white/50">
+                <a href="#program" class="hover:text-gold-300 transition">Program</a>
+                <a href="#warunki" class="hover:text-gold-300 transition">Warunki</a>
+                <a href="#certyfikat" class="hover:text-gold-300 transition">Certyfikat</a>
+                <a href="#faq" class="hover:text-gold-300 transition">FAQ</a>
+                <a href="#weryfikacja" class="hover:text-gold-300 transition">Weryfikacja</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="relative min-h-[85vh] flex items-center justify-center px-6 pt-20 overflow-hidden">
+        <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gold-300/5 rounded-full blur-[150px]"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <!-- Partners line -->
+            <div class="flex items-center justify-center gap-4 mb-8 text-xs font-semibold tracking-[0.25em] uppercase text-gold-300/60">
+                <span>Keller Williams</span>
+                <span class="text-gold-300/20">|</span>
+                <span>Nieruchomości Spod Lady</span>
+                <span class="text-gold-300/20">|</span>
+                <span>Akademia AI</span>
+            </div>
+
+            <h1 class="font-display text-5xl md:text-7xl font-bold leading-tight mb-6">
+                <span class="gold-text">Certyfikacja</span><br>
+                <span class="text-white">AI w Nieruchomościach</span>
+            </h1>
+
+            <p class="text-lg md:text-xl text-white/40 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Pierwszy w Polsce program certyfikacji praktycznego zastosowania sztucznej inteligencji w branży nieruchomości.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#program" class="px-8 py-4 bg-gradient-to-r from-gold-300 to-gold-500 text-navy-900 font-bold rounded-lg hover:shadow-lg hover:shadow-gold-300/20 transition-all">
+                    Poznaj program
+                </a>
+                <a href="#weryfikacja" class="px-8 py-4 border border-gold-300/30 text-gold-300 font-semibold rounded-lg hover:bg-gold-300/5 transition-all">
+                    Zweryfikuj certyfikat
+                </a>
+            </div>
+
+            <!-- Badge -->
+            <div class="mt-16 inline-flex items-center gap-3 px-5 py-3 rounded-full glass">
+                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                <span class="text-xs text-white/50">Najbliższy warsztat: <strong class="text-gold-300">kwiecień 2026</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHAT IS IT -->
+    <section id="program" class="py-24 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-300/50 block mb-4">O programie</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold mb-6">Czym jest certyfikacja <span class="gold-text">KW-NSL-AI</span>?</h2>
+                <p class="text-white/40 max-w-2xl mx-auto">
+                    Program certyfikacji potwierdza praktyczne umiejętności wykorzystania narzędzi AI w codziennej pracy agenta nieruchomości. To nie teoria — to warsztaty hands-on z realnymi narzędziami.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="glass rounded-2xl p-8 glow glass-hover transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-gold-300/10 flex items-center justify-center mb-5">
+                        <svg width="24" height="24" fill="none" stroke="rgba(212,175,55,0.8)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gold-300">Warsztat praktyczny</h3>
+                    <p class="text-sm text-white/40 leading-relaxed">
+                        Intensywny dzień pracy z AI. Tworzysz opisy, analizujesz rynek, generujesz materiały marketingowe — na żywo, na swoich danych.
+                    </p>
+                </div>
+
+                <div class="glass rounded-2xl p-8 glow glass-hover transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-gold-300/10 flex items-center justify-center mb-5">
+                        <svg width="24" height="24" fill="none" stroke="rgba(212,175,55,0.8)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gold-300">Certyfikat numerowany</h3>
+                    <p class="text-sm text-white/40 leading-relaxed">
+                        Każdy absolwent otrzymuje imiennie numerowany certyfikat KW-NSL-AI z unikalnym kodem weryfikacyjnym online.
+                    </p>
+                </div>
+
+                <div class="glass rounded-2xl p-8 glow glass-hover transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-gold-300/10 flex items-center justify-center mb-5">
+                        <svg width="24" height="24" fill="none" stroke="rgba(212,175,55,0.8)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-gold-300">3 organizacje</h3>
+                    <p class="text-sm text-white/40 leading-relaxed">
+                        Sygnowany przez Keller Williams, Nieruchomości Spod Lady i Akademię AI. Rozpoznawalny w branży.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DAY SLIDER -->
+    <section class="py-24 px-6 border-t border-white/5">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-300/50 block mb-4">Twój dzień z AI</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold mb-4">Tak będzie wyglądał <span class="gold-text">Twój dzień</span></h2>
+                <p class="text-white/40 max-w-2xl mx-auto">Po warsztacie Twoje AI pracuje od rana do wieczora. Ty prowadzisz spotkania — resztę robi system.</p>
+            </div>
+
+            <div class="day-slider-wrapper mx-auto">
+                <div class="day-badge">
+                    <div class="day-dot"></div>
+                    <span>TAK MOŻE WYGLĄDAĆ TWÓJ DZIEŃ</span>
+                </div>
+                <div class="day-track">
+                    <div class="day-inner" id="dayScrollInner"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+    .day-slider-wrapper {
+        width: 100%;
+        max-width: 580px;
+        background: linear-gradient(180deg, rgba(11,26,48,0.8) 0%, rgba(6,14,26,0.9) 100%);
+        border: 1px solid rgba(212,175,55,0.12);
+        border-radius: 32px;
+        padding: 40px 28px;
+        position: relative;
+        overflow: hidden;
+        height: 700px;
+        box-shadow: 0 8px 60px rgba(0,0,0,0.3), 0 0 80px rgba(212,175,55,0.04);
+    }
+    .day-badge {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: rgba(212,175,55,0.08);
+        border: 1px solid rgba(212,175,55,0.15);
+        border-radius: 100px;
+        padding: 12px 28px;
+        width: fit-content;
+        margin: 0 auto 28px;
+        position: relative;
+        z-index: 10;
+    }
+    .day-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: #d4af37;
+        animation: dayDotPulse 2s ease-in-out infinite;
+    }
+    @keyframes dayDotPulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.5; transform: scale(0.8); }
+    }
+    .day-badge span {
+        font-family: 'Inter', sans-serif;
+        font-weight: 700;
+        font-size: 0.85rem;
+        letter-spacing: 0.14em;
+        color: #d4af37;
+    }
+    .day-track {
+        position: relative;
+        height: calc(100% - 70px);
+        overflow: hidden;
+    }
+    .day-track::before,
+    .day-track::after {
+        content: '';
+        position: absolute;
+        left: 0; right: 0;
+        height: 90px;
+        z-index: 5;
+        pointer-events: none;
+    }
+    .day-track::before {
+        top: 0;
+        background: linear-gradient(180deg, rgba(11,26,48,0.95) 0%, transparent 100%);
+    }
+    .day-track::after {
+        bottom: 0;
+        background: linear-gradient(0deg, rgba(6,14,26,0.95) 0%, transparent 100%);
+    }
+    .day-inner {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        animation: dayScroll 36s linear infinite;
+    }
+    @keyframes dayScroll {
+        0% { transform: translateY(0); }
+        100% { transform: translateY(-50%); }
+    }
+    .day-track:hover .day-inner {
+        animation-play-state: paused;
+    }
+    .day-card {
+        background: rgba(255,255,255,0.04);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(212,175,55,0.08);
+        border-radius: 20px;
+        padding: 26px 28px;
+        flex-shrink: 0;
+        transition: all 0.3s ease;
+    }
+    .day-card:hover {
+        background: rgba(255,255,255,0.07);
+        border-color: rgba(212,175,55,0.2);
+        transform: scale(1.02);
+        box-shadow: 0 8px 32px rgba(212,175,55,0.06);
+    }
+    .day-card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 12px;
+    }
+    .day-card-time {
+        font-family: 'Inter', sans-serif;
+        font-size: 1.35rem;
+        font-weight: 700;
+        color: rgba(255,255,255,0.85);
+    }
+    .day-card-agent {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        padding: 7px 16px;
+        border-radius: 100px;
+        color: #fff;
+        white-space: nowrap;
+    }
+    .da-prospecting  { background: rgba(212,175,55,0.25); color: #d4af37; }
+    .da-wycena       { background: rgba(180,150,50,0.2); color: #c9a832; }
+    .da-ogloszenia   { background: rgba(100,160,90,0.2); color: #7dba6e; }
+    .da-marketing    { background: rgba(150,110,180,0.2); color: #b48ed0; }
+    .da-negocjacje   { background: rgba(90,150,180,0.2); color: #6fb8d4; }
+    .da-crm          { background: rgba(180,90,120,0.2); color: #d47a9a; }
+    .da-raporty      { background: rgba(80,140,110,0.2); color: #5ebf8a; }
+    .da-coo          { background: rgba(180,155,100,0.2); color: #c4a86a; }
+    .da-ghost        { background: rgba(150,150,150,0.2); color: #aaa; }
+    .da-monitor      { background: rgba(120,160,80,0.2); color: #8fc05a; }
+    .day-card-title {
+        font-family: 'Inter', sans-serif;
+        font-size: 1.15rem;
+        font-weight: 500;
+        color: rgba(255,255,255,0.75);
+        line-height: 1.45;
+        margin-bottom: 12px;
+    }
+    .day-card-status {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-family: 'Inter', sans-serif;
+        font-size: 0.8rem;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        color: rgba(255,255,255,0.25);
+    }
+    .day-card-status svg {
+        width: 17px;
+        height: 17px;
+        stroke: rgba(255,255,255,0.25);
+        fill: none;
+        stroke-width: 2;
+    }
+    .day-card.dc-progress {
+        background: rgba(212,175,55,0.06);
+        border-color: rgba(212,175,55,0.18);
+        box-shadow: 0 4px 24px rgba(212,175,55,0.06);
+    }
+    .day-card.dc-progress .day-card-time { color: #d4af37; }
+    .day-card.dc-progress .day-card-status { color: #d4af37; }
+    .day-card.dc-progress .day-card-status svg { stroke: #d4af37; animation: daySpin 2s linear infinite; }
+    @keyframes daySpin { 100% { transform: rotate(360deg); } }
+    .day-progress-bar {
+        height: 3px;
+        background: rgba(212,175,55,0.1);
+        border-radius: 3px;
+        margin-top: 14px;
+        overflow: hidden;
+    }
+    .day-progress-bar .day-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #d4af37, #f5e08e);
+        border-radius: 3px;
+        animation: dayProgressAnim 3s ease-in-out infinite;
+    }
+    @keyframes dayProgressAnim {
+        0% { width: 30%; }
+        50% { width: 75%; }
+        100% { width: 30%; }
+    }
+    @media (max-width: 620px) {
+        .day-slider-wrapper {
+            max-width: 100%;
+            border-radius: 24px;
+            padding: 28px 16px;
+            height: 600px;
+        }
+        .day-card { padding: 22px; }
+        .day-card-title { font-size: 1.02rem; }
+        .day-card-time { font-size: 1.15rem; }
+        .day-badge span { font-size: 0.75rem; }
+    }
+    </style>
+
+    <script>
+    (function() {
+        const DAY_CARDS = [
+            { time: '07:30', agent: 'AI COO', cls: 'da-coo', title: 'Plan dnia: 12 zadań, 3 priorytety, 2 spotkania z klientami', s: 'done' },
+            { time: '08:00', agent: 'AI MONITOR', cls: 'da-monitor', title: 'Alert: nowa oferta na OLX — 3-pokojowe, Wrzeszcz, poniżej rynku', s: 'done' },
+            { time: '08:45', agent: 'AI PROSPECTING', cls: 'da-prospecting', title: 'Odpowiedź na leada z OLX: wycena + propozycja spotkania', s: 'done' },
+            { time: '09:30', agent: 'AI WYCENA', cls: 'da-wycena', title: 'Raport cenowy: ul. Grunwaldzka — 47 transakcji, mediana 12 400 PLN/m²', s: 'done' },
+            { time: '10:15', agent: 'AI OGŁOSZENIA', cls: 'da-ogloszenia', title: 'Opis oferty ze zdjęć: 3-pokojowe, balkon, widok na park. Gotowy do publikacji', s: 'done' },
+            { time: '11:00', agent: 'AI NEGOCJACJE', cls: 'da-negocjacje', title: 'Przygotowanie do spotkania: argumenty cenowe, obiekcje sprzedającego, plan B', s: 'progress' },
+            { time: '12:30', agent: 'AI RAPORTY', cls: 'da-raporty', title: 'Prezentacja PDF dla właściciela: analiza rynku + rekomendacja cenowa', s: 'done' },
+            { time: '13:45', agent: 'AI GHOST', cls: 'da-ghost', title: 'Follow-up do 4 klientów: spersonalizowane wiadomości w Twoim stylu', s: 'done' },
+            { time: '14:30', agent: 'AI MARKETING', cls: 'da-marketing', title: '3 warianty posta na FB + story na Instagram dla nowej oferty', s: 'done' },
+            { time: '15:45', agent: 'AI CRM', cls: 'da-crm', title: 'Aktualizacja pipeline: 2 nowe leady, 1 umowa na wyłączność', s: 'done' },
+            { time: '16:30', agent: 'AI WYCENA', cls: 'da-wycena', title: 'Kalkulator ROI: kawalerka na wynajem — zwrot w 8.2 lat, yield 6.1%', s: 'done' },
+            { time: '17:15', agent: 'AI NEWSLETTER', cls: 'da-monitor', title: 'Newsletter ofert: 5 najlepszych okazji tego tygodnia — wysłany do 120 kontaktów', s: 'done' },
+            { time: '18:00', agent: 'AI COO', cls: 'da-coo', title: 'Podsumowanie dnia: 4 leady, 2 spotkania, 1 podpisana umowa', s: 'done' },
+            { time: '19:30', agent: 'AI CEO', cls: 'da-prospecting', title: 'Weekly review: co zadziałało, co zmienić, plan na przyszły tydzień', s: 'done' }
+        ];
+
+        function mkCard(c) {
+            const ip = c.s === 'progress';
+            const st = ip
+                ? '<div class="day-card-status"><svg viewBox="0 0 24 24"><path d="M12 2v4m0 12v4m-7.07-15.07l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/></svg>W TRAKCIE...</div><div class="day-progress-bar"><div class="day-fill"></div></div>'
+                : '<div class="day-card-status"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>WYKONANO</div>';
+            return '<div class="day-card'+(ip?' dc-progress':'')+'"><div class="day-card-header"><div class="day-card-time">'+c.time+'</div><div class="day-card-agent '+c.cls+'">'+c.agent+'</div></div><div class="day-card-title">'+c.title+'</div>'+st+'</div>';
+        }
+
+        const el = document.getElementById('dayScrollInner');
+        const html = DAY_CARDS.map(mkCard).join('');
+        el.innerHTML = html + html;
+
+        requestAnimationFrame(function() {
+            var h = el.scrollHeight / 2;
+            el.style.animationDuration = (h / 38) + 's';
+        });
+    })();
+    </script>
+
+    <!-- CONDITIONS -->
+    <section id="warunki" class="py-24 px-6 border-t border-white/5">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-300/50 block mb-4">Warunki</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold">Warunki uzyskania certyfikatu</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Requirements -->
+                <div class="glass rounded-2xl p-8">
+                    <h3 class="text-lg font-bold mb-6 text-gold-300 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold-300/10 flex items-center justify-center text-sm">1</span>
+                        Wymagania uczestnictwa
+                    </h3>
+                    <ul class="space-y-4 text-sm text-white/50">
+                        <li class="flex gap-3">
+                            <span class="text-gold-300 mt-0.5">&#10003;</span>
+                            <span>Aktywny agent nieruchomości lub osoba zawodowo związana z branżą</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-gold-300 mt-0.5">&#10003;</span>
+                            <span>Własny laptop z dostępem do internetu</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-gold-300 mt-0.5">&#10003;</span>
+                            <span>Konto w minimum jednym narzędziu AI (Claude, ChatGPT, Gemini)</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-gold-300 mt-0.5">&#10003;</span>
+                            <span>Opłacony udział w warsztacie przed datą wydarzenia</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Certification conditions -->
+                <div class="glass rounded-2xl p-8">
+                    <h3 class="text-lg font-bold mb-6 text-gold-300 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-gold-300/10 flex items-center justify-center text-sm">2</span>
+                        Warunki certyfikacji
+                    </h3>
+                    <ul class="space-y-4 text-sm text-white/50">
+                        <li class="flex gap-3">
+                            <span class="text-gold-300 mt-0.5">&#10003;</span>
+                            <span><strong class="text-white/70">100% obecności</strong> — pełne uczestnictwo w warsztacie (bez wcześniejszego wyjścia)</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-gold-300 mt-0.5">&#10003;</span>
+                            <span><strong class="text-white/70">Wykonanie ćwiczeń</strong> — aktywny udział we wszystkich zadaniach praktycznych</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-gold-300 mt-0.5">&#10003;</span>
+                            <span><strong class="text-white/70">Projekt końcowy</strong> — samodzielne wykonanie zadania podsumowującego z użyciem AI</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-gold-300 mt-0.5">&#10003;</span>
+                            <span><strong class="text-white/70">Akceptacja regulaminu</strong> — zgoda na warunki programu certyfikacji</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATE DETAILS -->
+    <section id="certyfikat" class="py-24 px-6 border-t border-white/5">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-300/50 block mb-4">Certyfikat</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold">Co otrzymujesz</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Certificate preview -->
+                <div class="glass rounded-2xl p-6 glow">
+                    <div class="aspect-[297/210] rounded-lg overflow-hidden bg-navy-900 flex items-center justify-center border border-gold-300/10">
+                        <div class="text-center p-8">
+                            <div class="w-16 h-16 mx-auto mb-4 rounded-full border-2 border-gold-300/40 flex items-center justify-center">
+                                <svg width="28" height="28" fill="none" stroke="rgba(212,175,55,0.7)" stroke-width="1.5" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="3"/><circle cx="12" cy="4" r="1.5"/><circle cx="12" cy="20" r="1.5"/>
+                                    <circle cx="4" cy="8" r="1.5"/><circle cx="20" cy="8" r="1.5"/>
+                                    <line x1="12" y1="9" x2="12" y2="5.5"/><line x1="12" y1="15" x2="12" y2="18.5"/>
+                                    <line x1="9.5" y1="10.5" x2="5.5" y2="8.5"/><line x1="14.5" y1="10.5" x2="18.5" y2="8.5"/>
+                                </svg>
+                            </div>
+                            <p class="text-xs tracking-[0.2em] uppercase text-gold-300/60 mb-2">Akademia AI</p>
+                            <p class="font-display text-xl text-white/80 mb-1">Certyfikat Ukończenia</p>
+                            <p class="text-[10px] text-white/30 tracking-wider">KW-NSL-AI-XXX-2026</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Details -->
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="w-10 h-10 shrink-0 rounded-lg bg-gold-300/10 flex items-center justify-center">
+                            <span class="text-gold-300 text-sm font-bold">#</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white/90 mb-1">Unikalna numeracja</h4>
+                            <p class="text-sm text-white/40">Każdy certyfikat ma niepowtarzalny numer: <code class="text-gold-300/70 bg-gold-300/5 px-2 py-0.5 rounded text-xs">KW-NSL-AI-001-2026</code></p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="w-10 h-10 shrink-0 rounded-lg bg-gold-300/10 flex items-center justify-center">
+                            <span class="text-gold-300 text-sm font-bold">&#9998;</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white/90 mb-1">3 podpisy organizatorów</h4>
+                            <p class="text-sm text-white/40">Sygnowany przez przedstawicieli Keller Williams, Nieruchomości Spod Lady i Akademii AI.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="w-10 h-10 shrink-0 rounded-lg bg-gold-300/10 flex items-center justify-center">
+                            <span class="text-gold-300 text-sm font-bold">&#8734;</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white/90 mb-1">Ważność bezterminowa</h4>
+                            <p class="text-sm text-white/40">Certyfikat potwierdza ukończenie warsztatu i nie wymaga odnowienia. Data warsztatu jest częścią certyfikatu.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="w-10 h-10 shrink-0 rounded-lg bg-gold-300/10 flex items-center justify-center">
+                            <span class="text-gold-300 text-sm font-bold">&#10003;</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white/90 mb-1">Weryfikacja online</h4>
+                            <p class="text-sm text-white/40">Każdy certyfikat można zweryfikować online wpisując numer KW-NSL-AI w systemie weryfikacji.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="w-10 h-10 shrink-0 rounded-lg bg-gold-300/10 flex items-center justify-center">
+                            <span class="text-gold-300 text-sm font-bold">PDF</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white/90 mb-1">Format cyfrowy</h4>
+                            <p class="text-sm text-white/40">Certyfikat dostarczany w formacie PDF (A4 landscape) do samodzielnego wydruku lub udostępnienia na LinkedIn.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LICENSE / LEGAL -->
+    <section class="py-24 px-6 border-t border-white/5">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-300/50 block mb-4">Licencja</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold">Licencja i regulamin certyfikacji</h2>
+            </div>
+
+            <div class="glass rounded-2xl p-8 md:p-12 space-y-8 text-sm text-white/50 leading-relaxed">
+
+                <div>
+                    <h3 class="text-base font-bold text-gold-300 mb-3">1. Wydawca certyfikatu</h3>
+                    <p>Certyfikat KW-NSL-AI jest wydawany wspólnie przez trzy podmioty: Keller Williams Polska (reprezentowany przez Wojtka Lisieckiego), społeczność Nieruchomości Spod Lady (reprezentowana przez Sylwię Wróblewską) oraz Akademię AI (reprezentowaną przez Dariusza Szucę). Certyfikat potwierdza ukończenie autorskiego warsztatu „AI w Nieruchomościach".</p>
+                </div>
+
+                <div>
+                    <h3 class="text-base font-bold text-gold-300 mb-3">2. Zakres certyfikacji</h3>
+                    <p>Certyfikat potwierdza, że jego posiadacz uczestniczył w pełnym warsztacie praktycznym i wykazał się umiejętnością zastosowania narzędzi AI w kontekście pracy agenta nieruchomości. Certyfikat <strong class="text-white/70">nie jest</strong> licencją zawodową, dyplomem uczelni wyższej ani uprawnieniem regulowanym.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-base font-bold text-gold-300 mb-3">3. Prawa posiadacza</h3>
+                    <ul class="space-y-2 mt-2">
+                        <li>&#8226; Posługiwanie się certyfikatem w CV, portfolio i mediach społecznościowych</li>
+                        <li>&#8226; Umieszczanie numeru certyfikatu na wizytówkach i materiałach zawodowych</li>
+                        <li>&#8226; Powoływanie się na ukończenie programu certyfikacji KW-NSL-AI</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-base font-bold text-gold-300 mb-3">4. Ograniczenia</h3>
+                    <ul class="space-y-2 mt-2">
+                        <li>&#8226; Certyfikat jest imienny i nie podlega przeniesieniu na inną osobę</li>
+                        <li>&#8226; Zabrania się modyfikacji, podrabiania lub kopiowania certyfikatu</li>
+                        <li>&#8226; Posiadacz nie może używać certyfikatu w sposób sugerujący nadanie uprawnień, których certyfikat nie obejmuje</li>
+                        <li>&#8226; Logo programu KW-NSL-AI nie może być używane bez pisemnej zgody organizatorów</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-base font-bold text-gold-300 mb-3">5. Unieważnienie</h3>
+                    <p>Organizatorzy zastrzegają sobie prawo do unieważnienia certyfikatu w przypadku stwierdzenia, że został uzyskany w sposób nieuczciwy lub jest wykorzystywany niezgodnie z regulaminem. O unieważnieniu posiadacz zostanie poinformowany drogą mailową.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-base font-bold text-gold-300 mb-3">6. Weryfikacja autentyczności</h3>
+                    <p>Każdy certyfikat posiada unikalny numer w formacie <code class="text-gold-300/70 bg-gold-300/5 px-2 py-0.5 rounded text-xs">KW-NSL-AI-XXX-2026</code>, który można zweryfikować w systemie online. Weryfikacja potwierdza: imię i nazwisko posiadacza, datę warsztatu oraz status certyfikatu (aktywny/unieważniony).</p>
+                </div>
+
+                <div>
+                    <h3 class="text-base font-bold text-gold-300 mb-3">7. Ochrona danych</h3>
+                    <p>Dane uczestników (imię, nazwisko, email) są przechowywane wyłącznie w celu prowadzenia rejestru certyfikatów i weryfikacji ich autentyczności. Nie są udostępniane podmiotom trzecim. Uczestnik może zażądać usunięcia swoich danych — skutkuje to unieważnieniem certyfikatu.</p>
+                </div>
+
+                <div class="pt-4 border-t border-white/5 text-xs text-white/25">
+                    Wersja regulaminu: 1.0 &nbsp;|&nbsp; Data: marzec 2026 &nbsp;|&nbsp; Kontakt: certyfikacja@akademia-ai.pl
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-24 px-6 border-t border-white/5">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-300/50 block mb-4">FAQ</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold">Najczęściej zadawane pytania</h2>
+            </div>
+
+            <div class="space-y-4">
+                <details class="glass rounded-xl group" open>
+                    <summary class="px-6 py-5 cursor-pointer flex justify-between items-center font-semibold text-white/80 hover:text-gold-300 transition">
+                        Ile trwa warsztat?
+                        <span class="text-gold-300/50 group-open:rotate-45 transition-transform text-xl">+</span>
+                    </summary>
+                    <div class="px-6 pb-5 text-sm text-white/40">
+                        Warsztat trwa jeden pełny dzień (6-8 godzin) z przerwami. Format: wykłady + ćwiczenia praktyczne + projekt końcowy.
+                    </div>
+                </details>
+
+                <details class="glass rounded-xl group">
+                    <summary class="px-6 py-5 cursor-pointer flex justify-between items-center font-semibold text-white/80 hover:text-gold-300 transition">
+                        Czy potrzebuję doświadczenia z AI?
+                        <span class="text-gold-300/50 group-open:rotate-45 transition-transform text-xl">+</span>
+                    </summary>
+                    <div class="px-6 pb-5 text-sm text-white/40">
+                        Nie. Warsztat jest zaprojektowany dla osób na każdym poziomie zaawansowania. Wystarczy podstawowa umiejętność obsługi komputera i przeglądarki.
+                    </div>
+                </details>
+
+                <details class="glass rounded-xl group">
+                    <summary class="px-6 py-5 cursor-pointer flex justify-between items-center font-semibold text-white/80 hover:text-gold-300 transition">
+                        Co jeśli nie zdam projektu końcowego?
+                        <span class="text-gold-300/50 group-open:rotate-45 transition-transform text-xl">+</span>
+                    </summary>
+                    <div class="px-6 pb-5 text-sm text-white/40">
+                        Projekt końcowy jest ćwiczeniem praktycznym, a nie egzaminem. Prowadzący pomaga podczas wykonania. Jeśli aktywnie uczestniczysz w warsztacie i wykonasz zadanie — certyfikat jest Twój.
+                    </div>
+                </details>
+
+                <details class="glass rounded-xl group">
+                    <summary class="px-6 py-5 cursor-pointer flex justify-between items-center font-semibold text-white/80 hover:text-gold-300 transition">
+                        Czy certyfikat jest uznawany przez PFRN?
+                        <span class="text-gold-300/50 group-open:rotate-45 transition-transform text-xl">+</span>
+                    </summary>
+                    <div class="px-6 pb-5 text-sm text-white/40">
+                        Certyfikat KW-NSL-AI jest niezależnym potwierdzeniem kompetencji, nie jest akredytowany przez PFRN ani inne organizacje regulujące zawód pośrednika. Jest natomiast sygnowany przez rozpoznawalne podmioty w branży nieruchomości.
+                    </div>
+                </details>
+
+                <details class="glass rounded-xl group">
+                    <summary class="px-6 py-5 cursor-pointer flex justify-between items-center font-semibold text-white/80 hover:text-gold-300 transition">
+                        Jak mogę użyć certyfikatu na LinkedIn?
+                        <span class="text-gold-300/50 group-open:rotate-45 transition-transform text-xl">+</span>
+                    </summary>
+                    <div class="px-6 pb-5 text-sm text-white/40">
+                        Dodaj certyfikat w sekcji „Licencje i certyfikaty" na LinkedIn. Nazwa: „AI w Nieruchomościach (KW-NSL-AI)". Organizacja wydająca: „Akademia AI × Keller Williams × Nieruchomości Spod Lady". ID poświadczenia: Twój numer certyfikatu.
+                    </div>
+                </details>
+
+                <details class="glass rounded-xl group">
+                    <summary class="px-6 py-5 cursor-pointer flex justify-between items-center font-semibold text-white/80 hover:text-gold-300 transition">
+                        Ile kosztuje udział?
+                        <span class="text-gold-300/50 group-open:rotate-45 transition-transform text-xl">+</span>
+                    </summary>
+                    <div class="px-6 pb-5 text-sm text-white/40">
+                        Cena warsztatu z certyfikacją: <strong class="text-white/70">500 PLN</strong> netto za osobę. Cena obejmuje: warsztat, materiały, certyfikat, dostęp do materiałów online po warsztacie.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- VERIFICATION -->
+    <section id="weryfikacja" class="py-24 px-6 border-t border-white/5">
+        <div class="max-w-2xl mx-auto text-center">
+            <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-300/50 block mb-4">Weryfikacja</span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold mb-6">Zweryfikuj certyfikat</h2>
+            <p class="text-white/40 mb-10">Wpisz numer certyfikatu aby potwierdzić jego autentyczność.</p>
+
+            <div class="glass rounded-2xl p-8 glow">
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <input type="text" placeholder="np. KW-NSL-AI-001-2026"
+                           class="flex-1 px-5 py-4 rounded-xl bg-navy-900 border border-white/10 text-white placeholder-white/20 focus:outline-none focus:border-gold-300/40 transition font-mono text-sm tracking-wider">
+                    <button class="px-8 py-4 bg-gradient-to-r from-gold-300 to-gold-500 text-navy-900 font-bold rounded-xl hover:shadow-lg hover:shadow-gold-300/20 transition-all whitespace-nowrap">
+                        Weryfikuj
+                    </button>
+                </div>
+                <div id="verify-result" class="mt-4 text-sm text-white/30 hidden">
+                    <!-- Results will appear here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 px-6 border-t border-white/5">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-4 text-xs text-white/25">
+                <span>&copy; 2026 Akademia AI</span>
+                <span>|</span>
+                <span>Keller Williams &times; Nieruchomości Spod Lady &times; Akademia AI</span>
+            </div>
+            <div class="text-xs text-white/20">
+                Program certyfikacji KW-NSL-AI v1.0
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
