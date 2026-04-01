@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Certyfikacja KW-NSL-AI — Akademia AI w Nieruchomościach</title>
 <meta name="description" content="Program certyfikacji AI w Nieruchomościach. Keller Williams × Nieruchomości Spod Lady × Akademia AI.">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -22,17 +22,19 @@
   --text-mid2: #5A4A3A;
   --text-light: #7d8fa8;
   --font-heading: 'Cinzel', serif;
-  --font-body: 'Montserrat', sans-serif;
+  --font-body: 'Inter', sans-serif;
   --font-decorative: 'Cormorant Garamond', serif;
 }
 
+html, body { overflow-x: hidden; }
 html { scroll-behavior: smooth; }
 
 body {
   background: var(--bg);
-  color: var(--text-mid);
+  color: var(--text-dark);
   font-family: var(--font-body);
-  font-size: 16px;
+  font-size: 18px;
+  font-weight: 500;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
@@ -87,10 +89,10 @@ section {
 }
 
 .section-subtitle {
-  font-family: var(--font-decorative);
-  font-style: italic;
+  font-family: var(--font-body);
+  font-style: normal;
   font-size: clamp(1.05rem, 2.5vw, 1.3rem);
-  color: var(--text-mid2);
+  color: var(--text-mid);
   margin-bottom: 40px;
   font-weight: 400;
 }
@@ -145,7 +147,7 @@ nav {
 .nav-logo-sub {
   display: block;
   font-size: 9px;
-  color: var(--text-light);
+  color: var(--text-mid);
   letter-spacing: 2px;
   text-transform: uppercase;
 }
@@ -158,7 +160,7 @@ nav {
 
 .nav-links a {
   font-size: 13px;
-  color: var(--text-light);
+  color: var(--text-mid);
   text-decoration: none;
   font-weight: 500;
   transition: color 0.3s;
@@ -214,7 +216,7 @@ nav {
 
 .hero-desc {
   font-size: 1.1rem;
-  color: var(--text-mid2);
+  color: var(--text-mid);
   max-width: 600px;
   margin: 0 auto 40px;
   line-height: 1.8;
@@ -274,7 +276,7 @@ nav {
   border-radius: 50px;
   padding: 10px 24px;
   font-size: 0.85rem;
-  color: var(--text-mid2);
+  color: var(--text-mid);
 }
 
 .hero-badge .pulse {
@@ -341,7 +343,7 @@ nav {
 
 .card p {
   font-size: 0.9rem;
-  color: var(--text-mid2);
+  color: var(--text-mid);
   line-height: 1.7;
 }
 
@@ -451,7 +453,7 @@ nav {
 
 .cert-feature p {
   font-size: 0.88rem;
-  color: var(--text-mid2);
+  color: var(--text-mid);
 }
 
 .cert-code {
@@ -485,7 +487,7 @@ nav {
 .license-card p,
 .license-card li {
   font-size: 0.9rem;
-  color: var(--text-mid2);
+  color: var(--text-mid);
   line-height: 1.7;
 }
 
@@ -512,7 +514,7 @@ nav {
   padding-top: 20px;
   border-top: 1px solid rgba(201,160,48,0.15);
   font-size: 0.8rem;
-  color: var(--text-light);
+  color: var(--text-mid);
 }
 
 /* ============ FAQ ============ */
@@ -555,7 +557,7 @@ details[open] summary .toggle {
 details .faq-body {
   padding: 0 24px 20px;
   font-size: 0.9rem;
-  color: var(--text-mid2);
+  color: var(--text-mid);
   line-height: 1.7;
 }
 
@@ -616,7 +618,7 @@ details .faq-body {
 #verify-result {
   margin-top: 16px;
   font-size: 0.9rem;
-  color: var(--text-light);
+  color: var(--text-mid);
   display: none;
 }
 
@@ -818,7 +820,7 @@ footer {
 
 footer p {
   font-size: 0.85rem;
-  color: var(--text-light);
+  color: var(--text-mid);
   margin-bottom: 6px;
 }
 
@@ -854,6 +856,7 @@ footer .footer-partners {
       </div>
     </div>
     <ul class="nav-links">
+      <li><a href="https://akademia-ai-strona.vercel.app">Szkolenie</a></li>
       <li><a href="#program">Program</a></li>
       <li><a href="#warunki">Warunki</a></li>
       <li><a href="#certyfikat">Certyfikat</a></li>
@@ -866,6 +869,7 @@ footer .footer-partners {
 <!-- ============ HERO ============ -->
 <section class="hero">
   <div class="container">
+    <div style="margin-bottom: 24px;"><img src="img/nsl-logo.png" alt="NSL Logo" style="height: 80px;"></div>
     <div class="hero-partners">
       <span>Keller Williams</span>
       <span class="sep">|</span>
@@ -1157,6 +1161,7 @@ footer .footer-partners {
 </section>
 
 <!-- ============ FOOTER ============ -->
+<div style="text-align: center; padding: 40px 0 0;"><img src="img/nsl-logo.png" alt="NSL Logo" style="height: 80px;"></div>
 <footer>
   <p>&copy; 2026 Akademia AI</p>
   <p class="footer-partners">Keller Williams &times; Nieruchomości Spod Lady &times; Akademia AI</p>
